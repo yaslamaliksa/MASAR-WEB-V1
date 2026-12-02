@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /ar/admin/
+Disallow: /en/admin/
+Disallow: /api/
+Sitemap: https://masarworks.com/sitemap.xml
